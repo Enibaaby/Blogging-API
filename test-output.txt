@@ -1,0 +1,4 @@
+
+> blogging-api@1.0.0 test
+> jest --testTimeout=10000 --forceExit --detectOpenHandles
+
